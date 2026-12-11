@@ -1,0 +1,6 @@
+# Slate & Pulse
+
+> Visual thinking and AI-bridge tools that help humans and AI understand each other clearly.
+
+- Website: https://slateandpulse.com
+- Contact: contact@slateandpulse.com

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 280" width="1024" height="1024">
+  <g transform="translate(16, 17)">
+    <!-- Top-left S flap -->
+    <polygon points="8,66 124,8 124,66 8,124" fill="#334155"/>
+    <!-- Bottom-left S flap + shadow under middle fold -->
+    <polygon points="8,180 124,122 124,180 8,238" fill="#334155"/>
+    <polygon points="66,151 124,122 124,180 105,189.5" fill="#223042"/>
+    <!-- Middle S diagonal folded ribbon -->
+    <polygon points="8,66 124,124 124,182 8,124" fill="#64748b"/>
+    <!-- Crisp left-edge paper fold facet -->
+    <polygon points="8,66 66,95 8,124" fill="#526277"/>
+    <!-- Right P wing -->
+    <polygon points="124,110 239,53 239,142 124,199" fill="#334155"/>
+    <!-- Subtle shadow strip on right wing next to pillar -->
+    <polygon points="176,84 191,77 191,166 176,173" fill="#283547"/>
+    <!-- Vertical P pillar (midnight navy) -->
+    <polygon points="124,110 176,84 176,212 124,238" fill="#0f172a"/>
+    <!-- Warm orange pulse beacon + concentric ring -->
+    <circle cx="178" cy="77" r="34.5" fill="none" stroke="#f97316" stroke-width="3.2"/>
+    <circle cx="178" cy="77" r="20" fill="#f97316"/>
+  </g>
+</svg>

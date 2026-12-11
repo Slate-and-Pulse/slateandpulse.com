@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Slate &amp; Pulse</title>
+  <meta name="description" content="Visual thinking and AI-bridge tools that help humans and AI understand each other clearly." />
+  <link rel="canonical" href="https://slateandpulse.com/" />
+  <meta name="theme-color" content="#0f172a" media="(prefers-color-scheme: dark)" />
+  <meta name="theme-color" content="#f8fafc" media="(prefers-color-scheme: light)" />
+
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://slateandpulse.com/" />
+  <meta property="og:title" content="Slate &amp; Pulse" />
+  <meta property="og:description" content="Visual thinking and AI-bridge tools that help humans and AI understand each other clearly." />
+  <meta property="og:image" content="https://slateandpulse.com/og-image.jpg" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Slate &amp; Pulse" />
+  <meta name="twitter:description" content="Visual thinking and AI-bridge tools that help humans and AI understand each other clearly." />
+  <meta name="twitter:image" content="https://slateandpulse.com/og-image.jpg" />
+
+  <link rel="stylesheet" href="/styles.css" />
+
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "Slate & Pulse",
+      "url": "https://slateandpulse.com",
+      "email": "mailto:contact@slateandpulse.com",
+      "description": "Visual thinking and AI-bridge tools that help humans and AI understand each other clearly.",
+      "logo": "https://slateandpulse.com/favicon.svg"
+    }
+  </script>
+</head>
+<body>
+  <header class="topbar">
+    <button
+      type="button"
+      id="theme-toggle"
+      class="theme-toggle"
+      aria-label="Toggle color theme"
+      title="Switch color theme"
+    >
+      <svg class="icon-sun" viewBox="0 0 20 20" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true">
+        <circle cx="10" cy="10" r="3.5" />
+        <path d="M10 2.5v1.6M10 15.9v1.6M2.5 10h1.6M15.9 10h1.6M4.7 4.7l1.1 1.1M14.2 14.2l1.1 1.1M15.3 4.7l-1.1 1.1M5.8 14.2l-1.1 1.1" />
+      </svg>
+      <svg class="icon-moon" viewBox="0 0 20 20" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M16.2 12.6A6.8 6.8 0 0 1 7.4 3.8a6.8 6.8 0 1 0 8.8 8.8Z" />
+      </svg>
+    </button>
+  </header>
+
+  <main class="viewport">
+    <!-- Subtle 2:1 isometric grid backdrop echoing the logo projection -->
+    <svg class="iso-backdrop" aria-hidden="true">
+      <defs>
+        <pattern id="iso-grid" width="64" height="32" patternUnits="userSpaceOnUse">
+          <path d="M0 16 L32 0 L64 16 L32 32 Z" fill="none" stroke="var(--grid-line)" stroke-width="1" />
+        </pattern>
+      </defs>
+      <rect width="100%" height="100%" fill="url(#iso-grid)" />
+    </svg>
+
+    <section class="hero" aria-labelledby="brand-heading">
+      <div
+        id="logo-stage"
+        class="logo-stage"
+        role="button"
+        tabindex="0"
+        aria-label="Slate &amp; Pulse animated isometric logo. Activate to emit a pulse."
+      >
+        <svg
+          class="logo-svg"
+          viewBox="-40 -20 360 320"
+          xmlns="http://www.w3.org/2000/svg"
+          aria-hidden="true"
+        >
+          <!-- Restrained isometric companion tiles echoing the 2:1 origami planes -->
+          <g class="sp-ghost-layer">
+            <g class="sp-ghost-drift-1">
+              <g class="sp-ghost sp-ghost-1">
+                <polygon points="-24,104 28,78 28,116 -24,142" fill="var(--ghost-tile-a)" />
+              </g>
+            </g>
+            <g class="sp-ghost-drift-2">
+              <g class="sp-ghost sp-ghost-2">
+                <polygon points="246,16 300,-11 300,26 246,53" fill="var(--ghost-tile-b)" />
+                <polygon points="274,174 316,153 316,186 274,207" fill="var(--ghost-tile-a)" />
+              </g>
+            </g>
+            <g class="sp-ghost-drift-3">
+              <g class="sp-ghost sp-ghost-3">
+                <polygon points="36,246 84,222 124,242 76,266" fill="var(--ghost-tile-c)" />
+              </g>
+            </g>
+          </g>
+
+          <!-- Slate & Pulse S+P isometric origami mark -->
+          <g transform="translate(16, 17)">
+            <!-- Top-left S flap -->
+            <g class="sp-hover sp-hover-top">
+              <g class="sp-float-a">
+                <g class="sp-part sp-s-top">
+                  <polygon points="8,66 124,8 124,66 8,124" fill="var(--sp-flap)" />
+                </g>
+              </g>
+            </g>
+
+            <!-- Bottom-left S flap + shadow under middle fold -->
+            <g class="sp-hover sp-hover-bottom">
+              <g class="sp-float-a">
+                <g class="sp-part sp-s-bottom">
+                  <polygon points="8,180 124,122 124,180 8,238" fill="var(--sp-flap)" />
+                  <polygon points="66,151 124,122 124,180 105,189.5" fill="var(--sp-shadow-deep)" />
+                </g>
+              </g>
+            </g>
+
+            <!-- Middle S diagonal folded ribbon + paper fold facet -->
+            <g class="sp-hover sp-hover-mid">
+              <g class="sp-float-a">
+                <g class="sp-part sp-s-mid">
+                  <polygon points="8,66 124,124 124,182 8,124" fill="var(--sp-ribbon)" />
+                  <polygon points="8,66 66,95 8,124" fill="var(--sp-fold)" />
+                </g>
+              </g>
+            </g>
+
+            <!-- Right P wing + pillar shadow strip -->
+            <g class="sp-hover sp-hover-wing">
+              <g class="sp-float-b">
+                <g class="sp-part sp-p-wing">
+                  <polygon points="124,110 239,53 239,142 124,199" fill="var(--sp-flap)" />
+                  <polygon points="176,84 191,77 191,166 176,173" fill="var(--sp-wing-shadow)" />
+                </g>
+              </g>
+            </g>
+
+            <!-- Vertical P pillar -->
+            <g class="sp-hover sp-hover-pillar">
+              <g class="sp-float-c">
+                <g class="sp-part sp-pillar">
+                  <polygon points="124,110 176,84 176,212 124,238" fill="var(--sp-pillar)" />
+                </g>
+              </g>
+            </g>
+
+            <!-- Warm orange pulse beacon + concentric ring + expanding wave -->
+            <g class="sp-hover sp-hover-beacon">
+              <g class="sp-float-b">
+                <g transform="translate(178, 77)">
+                  <circle class="sp-wave" cx="0" cy="0" r="34.5" fill="none" stroke="var(--pulse)" stroke-width="3.2" />
+                  <circle id="click-wave" class="sp-click-wave" cx="0" cy="0" r="34.5" fill="none" stroke="var(--pulse)" stroke-width="3.2" />
+                  <circle class="sp-ring" cx="0" cy="0" r="34.5" fill="none" stroke="var(--pulse)" stroke-width="3.2" />
+                  <circle class="sp-core" cx="0" cy="0" r="20" fill="var(--pulse)" />
+                </g>
+              </g>
+            </g>
+          </g>
+        </svg>
+      </div>
+
+      <div class="copy-block">
+        <h1 id="brand-heading" class="wordmark">
+          <span class="slate">Slate</span><span class="amp">&amp;</span><span class="pulse">Pulse</span>
+        </h1>
+        <p class="tagline">
+          Visual thinking and AI-bridge tools that help humans and AI understand each other clearly.
+        </p>
+      </div>
+
+      <div class="contact-row">
+        <a class="contact-pill" href="mailto:contact@slateandpulse.com">
+          <svg viewBox="0 0 20 20" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="2.5" y="4.5" width="15" height="11" rx="2" />
+            <path d="m3.5 5.8 6.5 4.9 6.5-4.9" />
+          </svg>
+          <span>contact@slateandpulse.com</span>
+        </a>
+        <button
+          type="button"
+          id="copy-email"
+          class="copy-btn"
+          aria-label="Copy contact@slateandpulse.com"
+          title="Copy email address"
+        >
+          <span id="copy-label">Copy</span>
+        </button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span>Crafted by <strong>Slate &amp; Pulse</strong></span>
+  </footer>
+
+  <script src="/main.js" defer></script>
+</body>
+</html>
